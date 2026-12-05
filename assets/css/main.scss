@@ -81,6 +81,23 @@
   }
 }
 
+/* research-interest tags under the sidebar bio (author.interests in _config.yml) */
+.author__interests {
+  margin: 0.4em 0 0;
+  line-height: 1.9;
+}
+
+.author__tag {
+  display: inline-block;
+  margin: 0 4px 4px 0;
+  padding: 1px 7px;
+  border-radius: 3px;
+  background-color: #f0f0f0;
+  color: #555;
+  font-size: 0.75em;
+  white-space: nowrap;
+}
+
 /* collapsible blocks (e.g. "Show more news") */
 .page__content details {
   margin: 0.5em 0 1em;

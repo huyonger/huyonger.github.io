@@ -27,6 +27,7 @@ author:
   name             : "Yong Hu"
   pronouns         : # example: "she/her"
   bio              : "Applied Scientist II, Microsoft"
+  interests        : ["Computer-Use Agents", "Robot-Use Agents", "Data Synthesis"] # tags shown under the bio
   location         : # TODO: e.g. "Beijing, China"
   employer         :
   uri              : # URL

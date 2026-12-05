@@ -33,7 +33,7 @@ redirect_from:
   _posts/ (and links to /blog/ once there are more). Nothing to edit here.
 {% endcomment %}
 
-I'm Yong Hu, an Applied Scientist II at [Microsoft](https://www.microsoft.com/), responsible for the Model Evolver of [Sico](https://github.com/microsoft/Sico). My current research focuses on vision-language models (VLMs), data synthesis, and embodied AI. I received my Master's degree in Software Engineering from [Beijing University of Posts and Telecommunications (BUPT)](https://www.bupt.edu.cn/) in 2025.
+I'm Yong Hu, an Applied Scientist II at [Microsoft](https://www.microsoft.com/), responsible for the Model Evolver of [Sico](https://github.com/microsoft/Sico). My current research focuses on Computer-Use Agents (CUA), Robot-Use Agents (RUA), and data synthesis for training them. I received my Master's degree in Software Engineering from [Beijing University of Posts and Telecommunications (BUPT)](https://www.bupt.edu.cn/) in 2025.
 
 ## News 🌟
 
