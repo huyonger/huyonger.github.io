@@ -37,6 +37,8 @@ I'm Yong Hu, an Applied Scientist II at [Microsoft](https://www.microsoft.com/),
 
 ## News 🌟
 
+<span class="news-date">Dec. 2026</span> We released the [Sico-GUI](https://huggingface.co/collections/microsoft/sico-gui) model family (0.8B, 2B, 4B and 9B), GUI agents for Android trained with data–model co-evolution: AndroidWorld success rate up by 16–29 points over the Qwen3.5 base models!<br>
+<span class="news-date">Nov. 2026</span> We published the [Sico-GUI technical report](https://github.com/microsoft/Sico/blob/main/docs/papers/sico-gui.pdf).<br>
 <span class="news-date">Jul. 2026</span> We released [GELab-Zero-4B-preview-Sico-Evolution](https://huggingface.co/microsoft/GELab-Zero-4B-preview-Sico-Evolution), the first open model evolved with [Sico](https://github.com/microsoft/Sico)'s model evolution pipeline: task success rate from 39.8% to 82.9%!
 
 {% if site.posts.size > 0 %}
@@ -49,10 +51,13 @@ I'm Yong Hu, an Applied Scientist II at [Microsoft](https://www.microsoft.com/),
 ## Projects 🧰
 
 - **[Sico](https://github.com/microsoft/Sico)**: an open-source Digital Worker platform for reliable execution, continuous co-evolution, and building enterprise AI assets. I work on its Model Evolver.
+- **[Sico-GUI](https://huggingface.co/collections/microsoft/sico-gui)**: a family of Android GUI agents (0.8B, 2B, 4B and 9B) fine-tuned from Qwen3.5 over seven rounds of data–model co-evolution, with a minimal [harness](https://github.com/microsoft/Sico/tree/main/evolution/model-evolver/sico-gui) to run them on a phone or emulator.
 - **[GELab-Zero-4B-preview-Sico-Evolution](https://huggingface.co/microsoft/GELab-Zero-4B-preview-Sico-Evolution)**: a 4B GUI agent fine-tuned (LoRA) from [GELab-Zero-4B-preview](https://huggingface.co/stepfun-ai/GELab-Zero-4B-preview) on Microsoft Edge and Copilot UI trajectories with Sico's model evolution pipeline.
 
 ## Publications 📚
 
+- <span class="venue">Tech Report 2026</span> [Sico-GUI: Training GUI Agents through Data and Model Co-Evolution](https://github.com/microsoft/Sico/blob/main/docs/papers/sico-gui.pdf)  
+  **Yong Hu**, Runkai Hua, Dapeng Hu, Zixin Li, Stephan Ludger Kölker, Junhao Zheng, Kexin Zhang, Shuang Liang, Changlin Zhao, Guohua Tang
 - <span class="venue">IJCNN 2026</span> [MSDDS: Multivariate Time Series Anomaly Detection via Multi-Scale Decomposition with Fusion and Dual-Stream Channel Transformer](https://ieeexplore.ieee.org/document/11729857)  
   Yuying Ma, Jiong Yu, Shu Li, **Yong Hu**
 
